@@ -1,0 +1,88 @@
+<Meta name="Relay_Protection">
+  <messagelist>
+    <message status="normal" label="build" groupid="400002" scope="Relay_Protection" id="456933181" classid="MessageObj"><![CDATA[Begin compiling with PSCAD Version 5.0.2]]></message>
+    <message status="normal" label="build" groupid="100006" link="351120747" id="351120747" classid="FileNavigator"><![CDATA[Generating 'C:\Users\Public\Documents\PSCAD\5.0\Examples\Protection\Relay_Protection.gf46\Relay_Protection.map'.]]><file scope="Relay_Protection">C:\Users\Public\Documents\PSCAD\5.0\Examples\Protection\Relay_Protection.gf46\Relay_Protection.map</file></message>
+    <message status="normal" label="build" groupid="100015" scope="Relay_Protection" id="2033951357" classid="MessageObj"><![CDATA[The total number of live nodes: 21]]></message>
+    <message status="normal" label="build" groupid="0" link="1575327646" id="1575327646" classid="FileNavigator"><![CDATA[Coding .mak file: 'C:\Users\Public\Documents\PSCAD\5.0\Examples\Protection\Relay_Protection.gf46\\Relay_Protection.mak']]><file scope="Relay_Protection">C:\Users\Public\Documents\PSCAD\5.0\Examples\Protection\Relay_Protection.gf46\\Relay_Protection.mak</file></message>
+    <message status="normal" label="build" groupid="100001" scope="Relay_Protection" id="2096502779" classid="MessageObj"><![CDATA[Non-professional licenses are limited to a single, electrical subsystem. Subsystem splitting has been internally disabled for this simulation.]]></message>
+    <message status="normal" label="build" groupid="400000" scope="Relay_Protection" id="566832714" classid="MessageObj"><![CDATA[Time for Compile: 4861ms  Make: 15ms]]></message>
+    <message status="normal" label="build" groupid="400000" scope="Relay_Protection" id="157604766" classid="MessageObj"><![CDATA[Solve Time = 485ms]]></message>
+    <message status="normal" label="build" groupid="100016" scope="Relay_Protection" id="88969543" classid="MessageObj"><![CDATA[Will execute (1): call C:\Program Files (x86)\GFortran\4.6\bin\gf46vars.bat]]></message>
+    <message status="normal" label="build" groupid="100016" scope="Relay_Protection" id="1404548588" classid="MessageObj"><![CDATA[Will execute (1): call "C:\Program Files (x86)\GFortran\4.6\bin\gf46vars.bat"]]></message>
+    <message status="normal" label="build" groupid="100016" scope="Relay_Protection" id="1717997791" classid="MessageObj"><![CDATA[Will execute (2): make -j -f Relay_Protection.mak]]></message>
+    <message status="normal" label="build" groupid="100016" scope="Relay_Protection" id="746681115" classid="MessageObj"><![CDATA[Will execute (2): "C:\Users\Public\Documents\PSCAD\5.0\Examples\Protection\Relay_Protection.gf46\Relay_Protection_mak.bat"]]></message>
+    <message status="normal" label="build" groupid="100005" scope="Relay_Protection" id="1541522925" classid="MessageObj"><![CDATA[Creating EMTDC executable...]]></message>
+    <message status="normal" label="build" groupid="0" scope="Relay_Protection" id="332002466" classid="MessageObj"><![CDATA[C:\Users\Public\Documents\PSCAD\5.0\Examples\Protection\Relay_Protection.gf46>call "C:\Program Files (x86)\GFortran\4.6\bin\gf46vars.bat" ]]></message>
+    <message status="normal" label="build" groupid="100004" scope="Relay_Protection" id="1644275702" classid="MessageObj"><![CDATA[Compiling 'Main.f' into object code.]]></message>
+    <message status="normal" label="build" groupid="100013" scope="Relay_Protection" id="1183786159" classid="MessageObj"><![CDATA[Linking objects and libraries into binary 'Relay_Protection.exe']]></message>
+    <message status="normal" label="build" groupid="400003" scope="Relay_Protection" id="56079490" classid="MessageObj"><![CDATA[Finished compiling with PSCAD Version 5.0.2]]></message>
+  </messagelist>
+  <ViewContext>
+    <Window defn="Relay_Protection:Main" call="0" />
+  </ViewContext>
+  <List classid="View">
+    <View name="Main" zoomscale="1.2" scrollx="0" scrolly="772" />
+    <View name="LINE1" zoomscale="1.2" scrollx="0" scrolly="144" />
+    <View name="process_signals1" zoomscale="1.2" scrollx="0" scrolly="408" />
+    <View name="dist_relay2" zoomscale="1.2" scrollx="222" scrolly="1092" />
+    <View name="process_signals2" zoomscale="0.96" scrollx="0" scrolly="496" />
+    <View name="dist_relay2_1" zoomscale="1.5" scrollx="0" scrolly="399" />
+    <View name="dist_relay1" zoomscale="0.768" scrollx="0" scrolly="525" />
+    <View name="Untitled" zoomscale="0.6144" scrollx="0" scrolly="0" />
+    <View name="ATI_Module" zoomscale="1.2" scrollx="121" scrolly="265" />
+  </List>
+  <Output device="EMTDC" version="2010" date="2026/11/29" time="22:50:17.000000">
+    <Domain name="Time" unit="s" mult="0.0" skew="0.0">
+      <Sample rate="10000.0" end="5000" />
+    </Domain>
+    <List classid="Analog">
+      <Analog name="Main(0):flt" index="1" gindex="100663297" id="76270576:0" label="" dim="1" unit="" min="-1" max="1" />
+      <Analog name="Main(0):Vs" index="2" gindex="100663298" id="76269352:0" label="" dim="3" unit="kV" min="-67.6056338028" max="129.577464789" />
+      <Analog name="Main(0):Is" index="5" gindex="100663301" id="76269760:0" label="" dim="3" unit="kA" min="-3.0" max="3.0" />
+      <Analog name="Main(0):B2" index="8" gindex="100663304" id="322247832:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0):Vr" index="9" gindex="100663305" id="1705470538:0" label="" dim="3" unit="kV" min="-67.6056338028" max="129.577464789" />
+      <Analog name="Main(0):Ir" index="12" gindex="100663308" id="396145749:0" label="" dim="3" unit="kA" min="-67.6056338028" max="129.577464789" />
+      <Analog name="Main(0):BR2_Trip" index="15" gindex="100663311" id="1310109520:0" label="" dim="1" unit="" min="-1" max="1" />
+      <Analog name="Main(0):B2" index="16" gindex="100663312" id="770978290:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0):BR1_Trip" index="17" gindex="100663313" id="872583131:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0):Z2" index="18" gindex="100663314" id="1695722195:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0):B1" index="19" gindex="100663315" id="552554432:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0):ATI_C" index="20" gindex="100663316" id="477118753:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0):ATI_B" index="21" gindex="100663317" id="699107445:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0):ATI_A" index="22" gindex="100663318" id="1045617951:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0):Counter" index="23" gindex="100663319" id="1501624996:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0):N_Healthy" index="24" gindex="100663320" id="57851487:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Xcircle" index="25" gindex="100663321" id="1361925085:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Xcircle" index="26" gindex="100663322" id="1278768151:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Rcircle" index="27" gindex="100663323" id="815612215:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Rcircle" index="28" gindex="100663324" id="1204199975:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Xca" index="29" gindex="100663325" id="10333653:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Xc" index="30" gindex="100663326" id="111786265:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Rca" index="31" gindex="100663327" id="819516492:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Rc" index="32" gindex="100663328" id="181632940:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Xbc" index="33" gindex="100663329" id="524018018:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Xb" index="34" gindex="100663330" id="253572533:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Rbc" index="35" gindex="100663331" id="1057848248:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Rb" index="36" gindex="100663332" id="802128281:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Xab" index="37" gindex="100663333" id="1199480338:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Xa" index="38" gindex="100663334" id="1510410667:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Rab" index="39" gindex="100663335" id="1498062102:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay1(0):Ra" index="40" gindex="100663336" id="283038658:0" label="" dim="1" unit="" min="-600.0" max="600.0" />
+      <Analog name="Main(0)\dist_relay2(0):Xca" index="41" gindex="100663337" id="498898347:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay2(0):Xc" index="42" gindex="100663338" id="1258685975:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay2(0):Rca" index="43" gindex="100663339" id="1796444638:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay2(0):Rc" index="44" gindex="100663340" id="1757017360:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay2(0):Xbc" index="45" gindex="100663341" id="892806311:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay2(0):Xb" index="46" gindex="100663342" id="1020535568:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay2(0):Rbc" index="47" gindex="100663343" id="321577677:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay2(0):Xcircle" index="48" gindex="100663344" id="591530985:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay2(0):Rb" index="49" gindex="100663345" id="1022452068:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay2(0):Xab" index="50" gindex="100663346" id="1405254747:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay2(0):Xa" index="51" gindex="100663347" id="1716728085:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay2(0):Rab" index="52" gindex="100663348" id="413994400:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay2(0):Rcircle" index="53" gindex="100663349" id="1905844883:0" label="" dim="1" unit="" min="-2.0" max="2.0" />
+      <Analog name="Main(0)\dist_relay2(0):Ra" index="54" gindex="100663350" id="191173113:0" label="" dim="1" unit="" min="-600.0" max="600.0" />
+    </List>
+    <List classid="Digital" />
+  </Output>
+</Meta>
